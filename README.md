@@ -15,15 +15,7 @@ We’ll go step by step:
 
 This is a full AI + Machine Learning project, perfect for students, developers, or anyone building a strong portfolio in Computer Vision and Deep Learning.
 
-✨ By the end of this video, you’ll learn how to:
-• Build an end-to-end Flask + AI web app
-• Train and test a model for gesture recognition
-• Convert sign language into readable text instantly
-• Deploy your entire project using Docker for scalability
 
 📌 Technologies Used: Python, Flask, OpenCV, TensorFlow, Keras, NumPy, Docker
 
-💬 If you’re starting in AI or Machine Learning, this tutorial will show you how to turn a real-world problem into a working, interactive web application!
 
-🔔 Subscribe for more projects on AI, ML, and Computer Vision: @SouvikChai
-📢 Share this video with friends who love building Machine Learning and Flask projects!
